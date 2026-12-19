@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth"><head><script>window.__EMBEDDED_STATE__ = {"startDate":"2025-08-28","envelopeOpen":false,"texts":{"hero-eyebrow":"\n                Aniversario de cada 28\n            ","hero-title":"\n                Para el amor de mi vida\n            ","hero-subtitle":"\n                Desde aquel 28 de agosto, cada día con vos se volvió mi lugar favorito en el mundo.\n            ","apology-text":"\n                    Perdoname por mis errores, por los días en que no estuve a la altura, por mis silencios o por las veces que te hice dudar. Aprendo de cada tropiezo para cuidarte mejor, escucharte con más paciencia y amarte como merecés.\n                ","promise-text":"\n                    Prometo elegirte en los días fáciles y en los difíciles, escuchar tu guitarra, leer cada palabra que escribas y cuidar nuestro amor con respeto y ternura.\n                ","letter-body":"\n                        \u003cp\u003eFeliz otro 28, mi vida. Escribirte estas líneas es una de las cosas que más paz me dan, porque en cada palabra intento devolver aunque sea un poquito de todo lo que me regalás.\u003c/p\u003e\n                        \u003cp\u003eMe enamoré de tu alma entera: de cómo tocás la guitarra cuando necesitás descargar el mundo, de cómo transformás tus sentimientos en textos que calan hondo, de tu humor que me salva en días grises y de esa mirada que me desarma.\u003c/p\u003e\n                        \u003cp\u003eCada pintura, cada carta anualidad, cada detalle hecho a mano y ese pin que guardo como oro me recuerdan lo afortunado que soy de tenerte. No importa la distancia ni las vueltas de la vida: mi lugar siempre va a ser a tu lado.\u003c/p\u003e\n                        \u003cp\u003eGracias por ser mi hogar, mi refugio y mi mejor historia. Te elijo hoy, en cada 28 y en todos los días que vienen.\u003c/p\u003e\n                        \u003cp class=\"font-semibold text-right pt-2\"\u003eCon todo mi corazón, tuyo para siempre.\u003c/p\u003e\n                    "},"reasons":[{"title":"Tu guitarra","front":"Cuando hacés sonar las cuerdas","back":"Me encanta cómo tu guitarra dice lo que a veces el ruido del mundo no deja escuchar."},{"title":"Tu escritura","front":"Cada palabra que nacen de vos","back":"Tenés una forma única de convertir emociones en textos que se me quedan para siempre."},{"title":"Tu cariño","front":"La ternura en los detalles","back":"Desde un mensaje inesperado hasta cada gesto, me hacés sentir cuidado y elegido."},{"title":"Tu fidelidad","front":"Estar siempre en el mismo barco","back":"Tu lealtad y tu compromiso me dan la tranquilidad de saber que caminamos juntos."},{"title":"Tu humor","front":"Las risas que me salvan","back":"Sabés cambiarme el día con una ocurrencia o un chiste en el momento exacto."},{"title":"Tu mirada","front":"Tus ojos y tu sonrisa","back":"Bastan dos segundos mirando tus ojos para que se me acomode el pecho."}],"polaroids":[{"photo":"","caption":"Nuestro momento favorito","date":"28 AGO"},{"photo":"","caption":"Risas que no se borran","date":"Recuerdo"},{"photo":"","caption":"Vos y yo","date":"Siempre"}],"keepsakes":[{"title":"Cartas, pinturas y el pin","date":"Anualidad","note":"Las cartas guardadas, las pinturas y el pin que me regalaste.","photo":""},{"title":"Nuestro rincón de recuerdos","date":"Vitrina","note":"Cada hoja doblada y cada detalle que construimos.","photo":""},{"title":"Tu pintura del lago","date":"Arte","note":"Los tonos azules y el cielo pintados con tu mano.","photo":""},{"title":"Flores de papel y dedicatorias","date":"Manualidad","note":"Flores que no se marchitan nunca.","photo":""},{"title":"Tus tres paisajes juntos","date":"Colección","note":"Tres cuadros que cuentan nuestra historia.","photo":""}],"dedications":[{"tag":"Guitarra","title":"Acordes de madrugada","note":"La melodía que me recuerda a tus manos."},{"tag":"28 de agosto","title":"Nuestro lugar","note":"Donde siempre quiero volver."},{"tag":"Promesa","title":"A tu lado","note":"En cada estación, sin apuro."}]};</script><script>(function(){
+function slug(s){
+  try{return s.trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu,'').replace(/\s+/g,'-');}
+  catch(e){return s.trim().toLowerCase().replace(/[^a-z0-9\s_-]/g,'').replace(/\s+/g,'-');}
+}
+function findHashTarget(hash){
+  if(!hash||hash==='#')return null;
+  var raw=hash.charAt(0)==='#'?hash.slice(1):hash;
+  var dec=raw;
+  try{dec=decodeURIComponent(raw);}catch(e){}
+  var el=document.getElementById(raw)||document.getElementById(dec);
+  if(el)return el;
+  try{
+    if(typeof CSS!=='undefined'&&CSS.escape){
+      el=document.querySelector('[name="'+CSS.escape(raw)+'"]')||
+         document.querySelector('[name="'+CSS.escape(dec)+'"]');
+    }else{
+      var named=document.getElementsByName(raw);
+      if(named&&named.length>0)return named[0];
+    }
+  }catch(e){}
+  if(el)return el;
+  var targetSlug=slug(dec);
+  if(targetSlug){
+    var headings=document.querySelectorAll('h1,h2,h3,h4,h5,h6');
+    for(var i=0;i<headings.length;i++){
+      if(slug(headings[i].textContent||'')===targetSlug)return headings[i];
+    }
+  }
+  return null;
+}
+function getInPageHash(a,href){
+  if(href.charAt(0)==='#')return href;
+  try{
+    var u=new URL(href,window.location.href);
+    if(u.hash&&u.origin===window.location.origin&&u.pathname===window.location.pathname){
+      return u.hash;
+    }
+  }catch(e){}
+  return null;
+}
+function findAnchor(target){
+  var el=target instanceof Element?target:(target&&target.parentElement?target.parentElement:null);
+  return el&&typeof el.closest==='function'?el.closest('a'):null;
+}
+function configureAnchor(a){
+  var href=a.getAttribute('href');
+  if(!href||href.trim().toLowerCase().indexOf('javascript:')===0||a.hasAttribute('download'))return;
+  if(getInPageHash(a,href)!==null)return;
+  var t=a.getAttribute('target');
+  if(!t||t.toLowerCase()!=='_blank'){a.setAttribute('target','_blank');}
+  if(!a.getAttribute('rel')){a.setAttribute('rel','noopener noreferrer');}
+}
+function configureAllAnchors(){
+  var anchors=document.querySelectorAll('a[href]');
+  for(var i=0;i<anchors.length;i++){configureAnchor(anchors[i]);}
+}
+function postOpenLink(rawUrl){
+  if(typeof rawUrl!=='string'||!rawUrl)return false;
+  try{
+    var u=new URL(rawUrl,document.baseURI);
+    if(u.protocol!=='http:'&&u.protocol!=='https:')return false;
+    window.parent.postMessage({'type':'robinCanvasOpenLink','url':u.href},'*');
+    return true;
+  }catch(e){return false;}
+}
+var nativeOpen=window.open;
+window.open=function(url){
+  if(url!==undefined&&url!==null&&postOpenLink(String(url)))return null;
+  return nativeOpen.apply(window,arguments);
+};
+if(document.readyState==='loading'){
+  document.addEventListener('DOMContentLoaded',configureAllAnchors,{once:true});
+}else{
+  configureAllAnchors();
+}
+document.addEventListener('click',function(event){
+  var a=findAnchor(event.target);
+  if(a)configureAnchor(a);
+},{capture:true});
+document.addEventListener('click',function(event){
+  if(event.defaultPrevented)return;
+  var a=findAnchor(event.target);
+  if(!a)return;
+  var href=a.getAttribute('href');
+  if(!href||href.trim().toLowerCase().indexOf('javascript:')===0||a.hasAttribute('download'))return;
+  var hash=getInPageHash(a,href);
+  if(hash===null){
+    if(postOpenLink(a.href))event.preventDefault();
+    return;
+  }
+  event.preventDefault();
+  if(hash==='#'){window.scrollTo({top:0,behavior:'smooth'});return;}
+  var targetEl=findHashTarget(hash);
+  if(targetEl){targetEl.scrollIntoView({behavior:'smooth',block:'start'});}
+});
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para el amor de mi vida — 28 de Agosto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&amp;family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'azul-cielo': '#9ec5e8',
+                        'azul-suave': '#d6e7f7',
+                        'azul-pizarra': '#3b628c',
+                        'azul-profundo': '#1f3a59',
+                        'crema': '#faf7f2',
+                        'papel': '#fffdf9',
+                        'dorado': '#c9a255',
+                        'dorado-claro': '#e8d39c'
+                    },
+                    fontFamily: {
+                        'script': ['"Alex Brush"', 'cursive'],
+                        'serif': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        'ui': ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        /* Fondo animado fluido y luminoso sin bloquear el rendimiento */
+        body {
+            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+            color: #1f3a59;
+            background:
+                radial-gradient(circle at 18% 22%, rgba(158, 197, 232, 0.72), transparent 42%),
+                radial-gradient(circle at 84% 78%, rgba(201, 162, 85, 0.34), transparent 46%),
+                linear-gradient(135deg, #cfe4f7 0%, #f5efe3 42%, #b6d6f2 75%, #ebd7a5 100%);
+            background-size: 260% 260%;
+            animation: bgFlow 16s ease-in-out infinite;
+            overflow-x: hidden;
+        }
+
+        @keyframes bgFlow {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .bg-starfield {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.35;
+            background-image:
+                radial-gradient(#3b628c 1.2px, transparent 1.2px),
+                radial-gradient(#c9a255 1.1px, transparent 1.1px);
+            background-size: 84px 84px, 128px 128px;
+            background-position: 0 0, 42px 64px;
+        }
+
+        .ambient-orb {
+            position: fixed;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 0;
+            filter: blur(34px);
+            opacity: 0.56;
+            will-change: transform;
+        }
+
+        .orb-1 {
+            width: 390px;
+            height: 390px;
+            top: -85px;
+            left: -85px;
+            background: radial-gradient(circle, #6da4d9, transparent 72%);
+            animation: orbDriftA 14s ease-in-out infinite;
+        }
+
+        .orb-2 {
+            width: 420px;
+            height: 420px;
+            bottom: -110px;
+            right: -95px;
+            background: radial-gradient(circle, #dfb968, transparent 72%);
+            animation: orbDriftB 17s ease-in-out infinite;
+        }
+
+        .orb-3 {
+            width: 340px;
+            height: 340px;
+            top: 42%;
+            left: 50%;
+            background: radial-gradient(circle, #95c3ec, transparent 74%);
+            opacity: 0.48;
+            animation: orbDriftA 20s ease-in-out infinite reverse;
+        }
+
+        @keyframes bgFlow {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .ambient-orb {
+            position: fixed;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 0;
+            filter: blur(42px);
+            opacity: 0.36;
+            will-change: transform;
+        }
+
+        .orb-1 {
+            width: 340px;
+            height: 340px;
+            top: -85px;
+            left: -85px;
+            background: radial-gradient(circle, #8ab9e6, transparent 70%);
+            animation: orbDriftA 17s ease-in-out infinite;
+        }
+
+        .orb-2 {
+            width: 380px;
+            height: 380px;
+            bottom: -110px;
+            right: -95px;
+            background: radial-gradient(circle, #e5cc8e, transparent 70%);
+            animation: orbDriftB 21s ease-in-out infinite;
+        }
+
+        .orb-3 {
+            width: 300px;
+            height: 300px;
+            top: 40%;
+            left: 52%;
+            background: radial-gradient(circle, #b9daf7, transparent 72%);
+            opacity: 0.3;
+            animation: orbDriftA 25s ease-in-out infinite reverse;
+        }
+
+        @keyframes orbDriftA {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(48px, 36px); }
+        }
+
+        @keyframes orbDriftB {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(-42px, -32px); }
+        }
+
+        /* Tarjetas decoradas con doble marco azul y dorado */
+        .surface-card {
+            background: rgba(255, 253, 249, 0.95);
+            border: 1.5px solid rgba(201, 162, 85, 0.58);
+            box-shadow:
+                0 14px 34px rgba(31, 58, 89, 0.09),
+                inset 0 0 0 5px rgba(214, 231, 247, 0.45),
+                inset 0 0 0 6px rgba(59, 98, 140, 0.14);
+        }
+
+        .corner-filigree {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            pointer-events: none;
+            color: rgba(201, 162, 85, 0.72);
+        }
+
+        /* Giro 3D para las 6 razones */
+        .flip-card {
+            perspective: 1150px;
+            height: 235px;
+            cursor: pointer;
+        }
+
+        .flip-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .flip-card.flipped .flip-inner {
+            transform: rotateY(180deg);
+        }
+
+        .flip-face {
+            position: absolute;
+            inset: 0;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 1.35rem;
+            padding: 1.4rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .flip-front {
+            background: linear-gradient(155deg, #cde2f5 0%, #f5fafe 52%, #dcebfa 100%);
+            border: 1.5px solid rgba(59, 98, 140, 0.38);
+            box-shadow: 0 10px 22px rgba(31, 58, 89, 0.09), inset 0 0 0 3px rgba(255, 253, 249, 0.7);
+        }
+
+        .flip-back {
+            background: linear-gradient(155deg, #1b3450 0%, #3b628c 100%);
+            color: #faf7f2;
+            border: 2px solid #c9a255;
+            transform: rotateY(180deg);
+            box-shadow: 0 14px 26px rgba(31, 58, 89, 0.22), inset 0 0 0 3px rgba(232, 211, 156, 0.25);
+        }
+
+        /* Sobre realista */
+        .envelope-wrapper {
+            position: relative;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .envelope-flap {
+            transform-origin: top center;
+            transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+        }
+
+        .envelope-open .envelope-flap {
+            transform: rotateX(175deg);
+            opacity: 0.12;
+        }
+
+        .letter-sheet {
+            background:
+                repeating-linear-gradient(
+                    to bottom,
+                    transparent 0px,
+                    transparent 31px,
+                    rgba(59, 98, 140, 0.13) 32px
+                ),
+                linear-gradient(180deg, #fffdf9 0%, #f8f3e8 100%);
+            border: 1.5px solid rgba(201, 162, 85, 0.7);
+            box-shadow: inset 0 0 0 7px rgba(214, 231, 247, 0.5), 0 20px 40px rgba(31, 58, 89, 0.14);
+        }
+
+        /* Partículas ligeras */
+        .particle {
+            position: fixed;
+            top: -24px;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.58;
+            animation: particleFall linear forwards;
+            will-change: transform;
+        }
+
+        @keyframes particleFall {
+            0% { transform: translateY(-20px) rotate(0deg); opacity: 0; }
+            15% { opacity: 0.65; }
+            85% { opacity: 0.5; }
+            100% { transform: translateY(105vh) rotate(240deg); opacity: 0; }
+        }
+
+        /* Confeti del juego final */
+        .confetti-piece {
+            position: fixed;
+            top: -16px;
+            width: 10px;
+            height: 16px;
+            border-radius: 3px;
+            pointer-events: none;
+            z-index: 60;
+            animation: confettiDrop 2.4s ease-out forwards;
+        }
+
+        @keyframes confettiDrop {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(620deg); opacity: 0; }
+        }
+
+        /* Toast */
+        #toast {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translate(-50%, 90px);
+            opacity: 0;
+            z-index: 70;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        #toast.show {
+            transform: translate(-50%, 0);
+            opacity: 1;
+        }
+
+        [contenteditable="true"]:focus {
+            outline: 2px dashed rgba(59, 98, 140, 0.55);
+            outline-offset: 4px;
+            border-radius: 6px;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-tex
